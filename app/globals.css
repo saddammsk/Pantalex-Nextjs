@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+@theme {
+  --shadow-3xl: 0px 16px 33.3px 2px #E3D7D0;
+  --shadow-4xl:0px 4px 100px 300px rgba(0, 0, 0, 0.25);
+  --color-black-1000: #020407;
+  --color-black-1100:#222121;
+  --color-black-1200:#010205;
+  --color-black-1300:#222122;
+  --color-gray-1000: #F4EEEB;
+  --color-gray-1100: #5F5051;
+  --color-gray-1200:#DEDACF;
+  --color-gray-1300:#9F9F9F;
+  --color-gray-1400:#CACACA;
+  --color-gray-1500:#9B9B9C;
+  --color-gray-1600:#545454;
+  --color-gray-1700:#2E2E2E;
+  --color-gray-1800:#FFEAE0;
+  --color-gray-1900:#F8F6F5;
+  --color-brown-1000:#53443D;
+  --shadow-shadow-1000: 0px -35px 33.8px 0px rgba(142, 142, 142, 0.22);
+
+
+  --breakpoint-sm: 575px;
+  --breakpoint-md: 767px;
+  --breakpoint-lg: 991px;
+  --breakpoint-xl: 1199px;
+  --breakpoint-2xl: 1365px;
+  --breakpoint-3xl: 1600px;
+}
+
+.box:hover {
+  background: linear-gradient(114deg, #C2886B 14.93%, #E2DAB1 82.57%);
+}
+.card-border{
+  background: linear-gradient(180deg, #FFB36B 0%, #F7DF90 100%);
+}
+
+html{
+  scroll-behavior: smooth;
+}
+
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+input[type=number] {
+  -moz-appearance: textfield;
+}
